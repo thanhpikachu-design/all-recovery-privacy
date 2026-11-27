@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — All Recovery: Photos &amp; Files</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #131c31;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --badge-bg: rgba(16, 185, 129, 0.14);
+      --badge-text: #34d399;
+      --border: rgba(148, 163, 184, 0.18);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.9rem; color: #fff; }
+    h2 { margin-top: 26px; font-size: 1.25rem; color: var(--accent); }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    ul { padding-left: 20px; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 28px 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .lang-nav {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .lang-nav a {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-nav">
+      <a href="#en">🇺🇸 English</a>
+      <a href="#vi">🇻🇳 Tiếng Việt</a>
+    </div>
+
+    <div class="card" id="en">
+      <span class="badge">✓ 100% Offline Processing • Zero Cloud Uploads • No INTERNET Permission</span>
+      <h1>Privacy Policy — All Recovery: Photos &amp; Files</h1>
+      <p class="meta">
+        <strong>Package ID:</strong> <code>com.thanhdesign.allrecoveryfiles</code> &nbsp;|&nbsp;
+        <strong>Developer:</strong> Thanh Design Studio &nbsp;|&nbsp;
+        <strong>Effective Date:</strong> November 27, 2026
+      </p>
+
+      <p>
+        <strong>All Recovery - Photos &amp; Files</strong> ("the App") is built from the ground up as a privacy-first,
+        <strong>100% offline</strong> file recovery and storage utility for Android. The App <strong>does not request the
+        <code>android.permission.INTERNET</code> permission</strong>, meaning it is technically incapable of transmitting
+        any of your personal files, photos, videos, documents, PIN codes, or notifications to external servers.
+      </p>
+
+      <h2>1. Data Collection &amp; Third-Party Sharing</h2>
+      <ul>
+        <li><strong>Personal Data Collected:</strong> None (Zero).</li>
+        <li><strong>Data Shared with Third Parties:</strong> None (Zero).</li>
+        <li><strong>Analytics, Tracking SDKs, or Cloud Storage:</strong> None.</li>
+      </ul>
+
+      <h2>2. How Device Permissions Are Used Locally</h2>
+      <ul>
+        <li>
+          <strong>All Files Access (<code>MANAGE_EXTERNAL_STORAGE</code>) &amp; Media Permissions
+          (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code>,
+          <code>READ_EXTERNAL_STORAGE</code>):</strong>
+          Requested strictly after displaying an in-app Prominent Disclosure dialog. Used exclusively on your device in
+          read-only scan mode to locate deleted or hidden media in system trash (<code>.trashed</code>), vendor recycle bins,
+          thumbnail caches (<code>.thumbdata</code>), and lost-extension files, and to write recovered copies back into your
+          device's public folders (<code>Pictures/AllRecovery</code>, <code>Movies/AllRecovery</code>, etc.) when you tap Restore.
+        </li>
+        <li>
+          <strong>Media Location (<code>ACCESS_MEDIA_LOCATION</code>):</strong>
+          Used solely on-device to preserve original EXIF metadata when restoring your own photos and videos.
+        </li>
+        <li>
+          <strong>Notification Access (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code> — Optional):</strong>
+          Only activated if you explicitly enable the <em>Deleted Message Saver</em> tool. Incoming messaging notification
+          banners are stored strictly inside your phone's private sandboxed Room database so you can read messages recalled
+          by senders. You can clear this history with one tap at any time.
+        </li>
+      </ul>
+
+      <h2>3. Private PIN Vault &amp; Smart Recycle Bin Security</h2>
+      <p>
+        Files moved into the Private Vault are obfuscated/encrypted locally inside the App's private directory and protected
+        by a salted SHA-256 hash of your 4-digit PIN. Files shredded via the Smart Recycle Bin are overwritten with zero bytes
+        (<code>0x00</code>) locally on your device.
+      </p>
+
+      <h2>4. Data Retention &amp; How to Delete Your Local Data</h2>
+      <p>
+        Because we do not collect or store any data on external servers, you remain in 100% control of your data at all times:
+      </p>
+      <ul>
+        <li>Tap <strong>Clear History</strong> in Restored Files or Deleted Message Saver inside the App.</li>
+        <li>Tap <strong>Empty Bin / Shred Forever</strong> in Smart Recycle Bin.</li>
+        <li>Clear App Storage in Android Settings or uninstall the App to permanently erase all local databases and vault files.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        The App is a general utility tool intended for users aged 13 and older and does not knowingly collect personal
+        information from anyone, including children under 13.
+      </p>
+
+      <h2>6. Contact Us</h2>
+      <p>
+        If you have any questions regarding this Privacy Policy, please contact us at:
+        <a href="mailto:thanhpikachu.design@gmail.com">thanhpikachu.design@gmail.com</a>
+      </p>
+    </div>
+
+    <div class="card" id="vi">
+      <span class="badge">✓ Xử Lý Offline 100% • Không Tải Lên Đám Mây • Không Xin Quyền INTERNET</span>
+      <h1>Chính Sách Quyền Riêng Tư — Khôi Phục File: Ảnh &amp; Video</h1>
+      <p class="meta">
+        <strong>Mã gói (Package ID):</strong> <code>com.thanhdesign.allrecoveryfiles</code> &nbsp;|&nbsp;
+        <strong>Nhà phát triển:</strong> Thanh Design Studio &nbsp;|&nbsp;
+        <strong>Ngày hiệu lực:</strong> 27/11/2026
+      </p>
+
+      <p>
+        <strong>Khôi Phục File - Ảnh &amp; Video (All Recovery)</strong> được thiết kế theo tiêu chuẩn bảo mật tuyệt đối
+        <strong>100% Offline ngay trên thiết bị</strong>. Ứng dụng <strong>không yêu cầu quyền truy cập mạng
+        (<code>android.permission.INTERNET</code>)</strong>, do đó về mặt kỹ thuật không một bức ảnh, video, tài liệu hay
+        tin nhắn nào của bạn có thể bị gửi ra khỏi điện thoại.
+      </p>
+
+      <h2>1. Thu thập &amp; Chia sẻ Dữ liệu</h2>
+      <ul>
+        <li><strong>Dữ liệu cá nhân thu thập:</strong> Không thu thập bất kỳ dữ liệu nào.</li>
+        <li><strong>Chia sẻ dữ liệu cho bên thứ ba:</strong> Không chia sẻ bất kỳ dữ liệu nào.</li>
+      </ul>
+
+      <h2>2. Mục đích sử dụng các Quyền trên Thiết bị</h2>
+      <ul>
+        <li>
+          <strong>Quyền Quản lý Tất cả Tệp (<code>MANAGE_EXTERNAL_STORAGE</code>) &amp; Quyền Media:</strong>
+          Chỉ kích hoạt sau khi hiển thị hộp thoại giải thích minh bạch trong ứng dụng, phục vụ duy nhất việc quét chỉ-đọc
+          các thư mục thùng rác (<code>.trashed</code>), ảnh thu nhỏ (<code>.thumbdata</code>), tệp ẩn và dọn tệp trùng lặp
+          ngay trên bộ nhớ máy của bạn.
+        </li>
+        <li>
+          <strong>Quyền Đọc Thông Báo (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code> — Tùy chọn):</strong>
+          Chỉ hoạt động khi bạn chủ động bật tính năng <em>Xem Tin Nhắn Đã Thu Hồi</em> để lưu nội dung thông báo vào cơ sở
+          dữ liệu cục bộ trên máy. Bạn có thể bấm <em>Xóa lịch sử</em> bất cứ lúc nào.
+        </li>
+      </ul>
+
+      <h2>3. Liên hệ Hỗ trợ</h2>
+      <p>
+        Mọi thắc mắc về quyền riêng tư xin liên hệ:
+        <a href="mailto:thanhpikachu.design@gmail.com">thanhpikachu.design@gmail.com</a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>
